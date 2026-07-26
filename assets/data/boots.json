@@ -1,0 +1,109 @@
+[
+  {
+    "brand": "Nike",
+    "model": "Mercurial Superfly 10 Elite",
+    "tier": "Elite",
+    "surface": "FG",
+    "bootRankScore": 9.8,
+    "communityScore": 9.6,
+    "weight": 185,
+    "image": "assets/images/nike_mercurial_superfly_10_elite_fg.png",
+    "description": "Designed for explosive speed and acceleration.",
+    "technologies": [
+      "Gripknit",
+      "Air Zoom",
+      "Flyknit",
+      "Speed Cage"
+    ],
+    "pros": [
+      "Extremely lightweight",
+      "Outstanding traction",
+      "Excellent lockdown"
+    ],
+    "cons": [
+      "Narrow fit",
+      "Premium price"
+    ],
+    "fit": "Narrow",
+    "upper": "Gripknit",
+    "soleplate": "Air Zoom",
+    "wideFeetFriendly": false,
+    "speed": 99,
+    "touch": 92,
+    "comfort": 86,
+    "traction": 96,
+    "stability": 84,
+    "durability": 82,
+    "weightScore": 99
+  },
+  {
+    "brand": "adidas",
+    "model": "Predator Elite",
+    "tier": "Elite",
+    "surface": "FG",
+    "bootRankScore": 9.7,
+    "communityScore": 9.5,
+    "weight": 215,
+    "image": "assets/images/nike_mercurial_superfly_10_elite_fg.png",
+    "description": "Control-focused football boot for precise passing and shooting.",
+    "technologies": [
+      "HybridTouch",
+      "Strikeskin"
+    ],
+    "pros": [
+      "Excellent ball control",
+      "Powerful striking",
+      "Comfortable fit"
+    ],
+    "cons": [
+      "Slightly heavier",
+      "Premium price"
+    ],
+    "fit": "Regular",
+    "upper": "HybridTouch",
+    "soleplate": "Controlplate",
+    "wideFeetFriendly": true,
+    "speed": 86,
+    "touch": 98,
+    "comfort": 93,
+    "traction": 91,
+    "stability": 97,
+    "durability": 92,
+    "weightScore": 80
+  },
+  {
+    "brand": "Mizuno",
+    "model": "Morelia Neo IV β",
+    "tier": "Elite",
+    "surface": "FG",
+    "bootRankScore": 9.6,
+    "communityScore": 9.7,
+    "weight": 190,
+    "image": "assets/images/nike_mercurial_superfly_10_elite_fg.png",
+    "description": "Premium kangaroo leather boot with exceptional comfort.",
+    "technologies": [
+      "K-Leather",
+      "BareFoot Knit"
+    ],
+    "pros": [
+      "Outstanding comfort",
+      "Excellent touch",
+      "Very lightweight"
+    ],
+    "cons": [
+      "Leather requires care",
+      "Higher price"
+    ],
+    "fit": "Regular",
+    "upper": "K-Leather",
+    "soleplate": "Mizuno Engineered Plate",
+    "wideFeetFriendly": true,
+    "speed": 88,
+    "touch": 97,
+    "comfort": 100,
+    "traction": 90,
+    "stability": 90,
+    "durability": 95,
+    "weightScore": 95
+  }
+]

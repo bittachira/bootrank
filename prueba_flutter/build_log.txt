@@ -1,0 +1,339 @@
+[  +10 ms] Artifact Instance of 'MaterialFonts' is not required, skipping update.
+[        ] Artifact Instance of 'GradleWrapper' is not required, skipping update.
+[        ] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[        ] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterSdk' is not required, skipping update.
+[        ] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FontSubsetArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'PubDependencies' is not required, skipping update.
+[   +4 ms] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterEngineStamp' is not required, skipping update.
+[        ] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[        ] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[  +18 ms] Artifact Instance of 'MaterialFonts' is not required, skipping update.
+[        ] Artifact Instance of 'GradleWrapper' is not required, skipping update.
+[        ] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterEngineStamp' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterSdk' is not required, skipping update.
+[        ] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FontSubsetArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'PubDependencies' is not required, skipping update.
+[   +4 ms] Skipping pub get: version match.
+[  +54 ms] Skipping generating web_plugin_registrant.dart because it is up-to-date.
+[  +17 ms] Generating C:\Users\bitta\Documents\Projects\bootrank\prueba_flutter\android\app\src\main\java\io\flutter\plugins\GeneratedPluginRegistrant.java
+[   +1 ms] Skipping generating GeneratedPluginRegistrant.java because it is up-to-date.
+[   +1 ms] Skipping generating generated_plugin_registrant.h because it is up-to-date.
+[        ] Skipping generating generated_plugin_registrant.cc because it is up-to-date.
+[        ] Skipping generating generated_plugins.cmake because it is up-to-date.
+[        ] Skipping generating generated_plugin_registrant.h because it is up-to-date.
+[        ] Skipping generating generated_plugin_registrant.cc because it is up-to-date.
+[        ] Skipping generating generated_plugins.cmake because it is up-to-date.
+[        ] Skipping generating GeneratedPluginRegistrant.h because it is up-to-date.
+[        ] Skipping generating GeneratedPluginRegistrant.m because it is up-to-date.
+[        ] Skipping generating GeneratedPluginRegistrant.swift because it is up-to-date.
+[  +28 ms] generated_plugin_registrant.dart not found. Skipping.
+[        ] Compiling lib\main.dart for the Web...
+[   +2 ms] Initializing file store
+[   +3 ms] Done initializing file store
+[  +26 ms] Skipping target: web_entrypoint
+[        ] invalidated build due to missing files: C:\Users\bitta\Documents\Projects\bootrank\prueba_flutter\web\*\index.html, C:\Users\bitta\Documents\Projects\bootrank\prueba_flutter\web\flutter_bootstrap.js
+[        ] Skipping target: dart_build
+[        ] Skipping target: gen_localizations
+[   +1 ms] web_templated_files: Starting due to {InvalidatedReasonKind.outputMissing: The following outputs were missing: C:\Users\bitta\Documents\Projects\bootrank\prueba_flutter\build\web\*\index.html, InvalidatedReasonKind.inputMissing: The following inputs were missing: C:\Users\bitta\Documents\Projects\bootrank\prueba_flutter\web\*\index.html,C:\Users\bitta\Documents\Projects\bootrank\prueba_flutter\web\flutter_bootstrap.js}
+[   +2 ms] web_static_assets: Starting due to {InvalidatedReasonKind.outputMissing: The following outputs were missing: C:\Users\bitta\Documents\Projects\bootrank\prueba_flutter\.dart_tool\flutter_build\152ec14db763458621e09e30184958b3\flutter.js,C:\Users\bitta\Documents\Projects\bootrank\prueba_flutter\.dart_tool\flutter_build\152ec14db763458621e09e30184958b3\canvaskit\canvaskit.js,C:\Users\bitta\Documents\Projects\bootrank\prueba_flutter\.dart_tool\flutter_build\152ec14db763458621e09e30184958b3\canvaskit\canvaskit.js.symbols,C:\Users\bitta\Documents\Projects\bootrank\prueba_flutter\.dart_tool\flutter_build\152ec14db763458621e09e30184958b3\canvaskit\canvaskit.wasm,C:\Users\bitta\Documents\Projects\bootrank\prueba_flutter\.dart_tool\flutter_build\152ec14db763458621e09e30184958b3\canvaskit\chromium\canvaskit.js,C:\Users\bitta\Documents\Projects\bootrank\prueba_flutter\.dart_tool\flutter_build\152ec14db763458621e09e30184958b3\canvaskit\chromium\canvaskit.js.symbols,C:\Users\bitta\Documents\Projects\bootrank\prueba_flutter\.dart_tool\flutter_build\152ec14db763458621e09e30184958b3\canvaskit\chromium\canvaskit.wasm,C:\Users\bitta\Documents\Projects\bootrank\prueba_flutter\.dart_tool\flutter_build\152ec14db763458621e09e30184958b3\canvaskit\experimental_webparagraph\canvaskit.js,C:\Users\bitta\Documents\Projects\bootrank\prueba_flutter\.dart_tool\flutter_build\152ec14db763458621e09e30184958b3\canvaskit\experimental_webparagraph\canvaskit.js.symbols,C:\Users\bitta\Documents\Projects\bootrank\prueba_flutter\.dart_tool\flutter_build\152ec14db763458621e09e30184958b3\canvaskit\experimental_webparagraph\canvaskit.wasm,C:\Users\bitta\Documents\Projects\bootrank\prueba_flutter\.dart_tool\flutter_build\152ec14db763458621e09e30184958b3\canvaskit\skwasm.js,C:\Users\bitta\Documents\Projects\bootrank\prueba_flutter\.dart_tool\flutter_build\152ec14db763458621e09e30184958b3\canvaskit\skwasm.js.symbols,C:\Users\bitta\Documents\Projects\bootrank\prueba_flutter\.dart_tool\flutter_build\152ec14db763458621e09e30184958b3\canvaskit\skwasm.wasm,C:\Users\bitta\Documents\Projects\bootrank\prueba_flutter\.dart_tool\flutter_build\152ec14db763458621e09e30184958b3\canvaskit\skwasm_heavy.js,C:\Users\bitta\Documents\Projects\bootrank\prueba_flutter\.dart_tool\flutter_build\152ec14db763458621e09e30184958b3\canvaskit\skwasm_heavy.js.symbols,C:\Users\bitta\Documents\Projects\bootrank\prueba_flutter\.dart_tool\flutter_build\152ec14db763458621e09e30184958b3\canvaskit\skwasm_heavy.wasm,C:\Users\bitta\Documents\Projects\bootrank\prueba_flutter\.dart_tool\flutter_build\152ec14db763458621e09e30184958b3\canvaskit\wimp.js,C:\Users\bitta\Documents\Projects\bootrank\prueba_flutter\.dart_tool\flutter_build\152ec14db763458621e09e30184958b3\canvaskit\wimp.js.symbols,C:\Users\bitta\Documents\Projects\bootrank\prueba_flutter\.dart_tool\flutter_build\152ec14db763458621e09e30184958b3\canvaskit\wimp.wasm}
+[ +207 ms] Skipping target: dart2js
+[   +1 ms] web_static_assets: Complete
+[   +3 ms] dart2wasm: Starting due to {}
+[   +3 ms] executing: C:\src\flutter\bin\cache\dart-sdk\bin\dart.exe compile wasm --packages=C:\Users\bitta\Documents\Projects\bootrank\prueba_flutter\.dart_tool\package_config.json --extra-compiler-option=--platform=C:\src\flutter\bin\cache\flutter_web_sdk\kernel\dart2wasm_platform.dill -Ddart.vm.profile=false -Ddart.vm.product=true --extra-compiler-option=--delete-tostring-package-uri=dart:ui --extra-compiler-option=--delete-tostring-package-uri=package:flutter --extra-compiler-option=--import-shared-memory --extra-compiler-option=--shared-memory-max-pages=32768 -DFLUTTER_VERSION=3.44.7 -DFLUTTER_CHANNEL=[user-branch] -DFLUTTER_GIT_URL=unknown source -DFLUTTER_FRAMEWORK_REVISION=84fc5cbb22 -DFLUTTER_ENGINE_REVISION=69c8c61792 -DFLUTTER_DART_VERSION=3.12.2 -DFLUTTER_WEB_USE_SKIA=false -DFLUTTER_WEB_USE_SKWASM=true -DFLUTTER_WEB_CANVASKIT_URL=https://www.gstatic.com/flutter-canvaskit/69c8c61792f04cc809dfef0c910414fb9afc06cd/ --extra-compiler-option=--depfile=C:\Users\bitta\Documents\Projects\bootrank\prueba_flutter\.dart_tool\flutter_build\152ec14db763458621e09e30184958b3\dart2wasm.d -O2 --strip-wasm --no-source-maps --minify --extra-compiler-option=--dry-run -o C:\Users\bitta\Documents\Projects\bootrank\prueba_flutter\.dart_tool\flutter_build\152ec14db763458621e09e30184958b3\main.dart.wasm C:\Users\bitta\Documents\Projects\bootrank\prueba_flutter\.dart_tool\flutter_build\152ec14db763458621e09e30184958b3\main.dart
+[  +12 ms] web_templated_files: Complete
+[+3673 ms] 
+           ===== CRASH =====
+           ExceptionCode=-1073741819, ExceptionFlags=0, ExceptionAddress=000001BF792DA3DE
+           version=3.12.2 (stable) (Tue Jun 9 01:11:39 2026 -0700) on "windows_x64"
+           pid=18996, thread=22804, isolate_group=main(000001BF7A073FE0), isolate=main(000001BF76BAED70)
+           os=windows, arch=x64, comp=no, sim=no
+           isolate_instructions=1bf78e6ec00, vm_instructions=1bf78e68000
+           fp=4c38bfe490, sp=4c38bfe1e0, pc=1bf792da3de
+             pc 0x000001bf792da3de fp 0x0000004c38bfe490 Unknown symbol
+             pc 0x000001bf793be8ff fp 0x0000004c38bfe4b8 Unknown symbol
+             pc 0x000001bf794748e3 fp 0x0000004c38bfe4c8 Unknown symbol
+             pc 0x000001bf7939ec96 fp 0x0000004c38bfe520 Unknown symbol
+             pc 0x000001bf79474677 fp 0x0000004c38bfe530 Unknown symbol
+             pc 0x000001bf792b06ed fp 0x0000004c38bfe560 Unknown symbol
+             pc 0x000001bf793b3b56 fp 0x0000004c38bfe5b0 Unknown symbol
+             pc 0x000001bf793be8ff fp 0x0000004c38bfe5d8 Unknown symbol
+             pc 0x000001bf794748e3 fp 0x0000004c38bfe5e8 Unknown symbol
+             pc 0x000001bf7939ec96 fp 0x0000004c38bfe640 Unknown symbol
+             pc 0x000001bf79474677 fp 0x0000004c38bfe650 Unknown symbol
+             pc 0x000001bf792b06ed fp 0x0000004c38bfe680 Unknown symbol
+             pc 0x000001bf793b3b56 fp 0x0000004c38bfe6d0 Unknown symbol
+             pc 0x000001bf793be8ff fp 0x0000004c38bfe6f8 Unknown symbol
+             pc 0x000001bf794748e3 fp 0x0000004c38bfe708 Unknown symbol
+             pc 0x000001bf7939ec96 fp 0x0000004c38bfe760 Unknown symbol
+             pc 0x000001bf79474677 fp 0x0000004c38bfe770 Unknown symbol
+             pc 0x000001bf792b06ed fp 0x0000004c38bfe7a0 Unknown symbol
+             pc 0x000001bf793b3b56 fp 0x0000004c38bfe7f0 Unknown symbol
+             pc 0x000001bf793b8774 fp 0x0000004c38bfe838 Unknown symbol
+             pc 0x000001bf794747cb fp 0x0000004c38bfe848 Unknown symbol
+             pc 0x000001bf7939ec96 fp 0x0000004c38bfe8a0 Unknown symbol
+             pc 0x000001bf79474677 fp 0x0000004c38bfe8b0 Unknown symbol
+             pc 0x000001bf792b06ed fp 0x0000004c38bfe8e0 Unknown symbol
+             pc 0x000001bf7941d9e3 fp 0x0000004c38bfe930 Unknown symbol
+             pc 0x000001bf79473dbf fp 0x0000004c38bfe940 Unknown symbol
+             pc 0x000001bf792b06ed fp 0x0000004c38bfe970 Unknown symbol
+             pc 0x000001bf79463b2c fp 0x0000004c38bfe9b0 Unknown symbol
+             pc 0x000001bf79491c80 fp 0x0000004c38bfe9d8 Unknown symbol
+             pc 0x000001bf79472d8f fp 0x0000004c38bfe9e8 Unknown symbol
+             pc 0x000001bf7943c8c8 fp 0x0000004c38bfea30 Unknown symbol
+             pc 0x000001bf79463327 fp 0x0000004c38bfea70 Unknown symbol
+             pc 0x000001bf79519c94 fp 0x0000004c38bfea88 Unknown symbol
+             pc 0x000001bf7971762f fp 0x0000004c38bfea98 Unknown symbol
+             pc 0x000001bf79472c3f fp 0x0000004c38bfeaa8 Unknown symbol
+             pc 0x000001bf7943c8c8 fp 0x0000004c38bfeaf0 Unknown symbol
+             pc 0x000001bf794637bc fp 0x0000004c38bfeb30 Unknown symbol
+             pc 0x000001bf7959053a fp 0x0000004c38bfeb78 Unknown symbol
+             pc 0x000001bf79590414 fp 0x0000004c38bfec10 Unknown symbol
+             pc 0x000001bf798073cd fp 0x0000004c38bfec98 Unknown symbol
+             pc 0x000001bf79806e57 fp 0x0000004c38bfecd8 Unknown symbol
+             pc 0x000001bf7971e5a8 fp 0x0000004c38bfed08 Unknown symbol
+             pc 0x000001bf78e8054c fp 0x0000004c38bfed88 Unknown symbol
+             pc 0x000001bf78e8064d fp 0x0000004c38bfedc8 Unknown symbol
+             pc 0x000001bf7971f6ea fp 0x0000004c38bfee28 Unknown symbol
+             pc 0x000001bf78e81132 fp 0x0000004c38bfeea0 Unknown symbol
+             pc 0x000001bf78e811f8 fp 0x0000004c38bfeed8 Unknown symbol
+             pc 0x000001bf7957d699 fp 0x0000004c38bfef20 Unknown symbol
+             pc 0x000001bf79600229 fp 0x0000004c38bfef48 Unknown symbol
+             pc 0x000001bf78e7cbf4 fp 0x0000004c38bfef68 Unknown symbol
+             pc 0x000001bf78e7ca69 fp 0x0000004c38bfefb8 Unknown symbol
+             pc 0x000001bf78e7ca2f fp 0x0000004c38bfefc8 Unknown symbol
+             pc 0x000001bf78e79336 fp 0x0000004c38bfefe0 Unknown symbol
+             pc 0x000001bf78e792d5 fp 0x0000004c38bff008 Unknown symbol
+             pc 0x000001bf78e6c6cb fp 0x0000004c38bff130 Unknown symbol
+           -- End of DumpStackTrace
+             pc 0x000001bf792da3de fp 0x0000004c38bfe490 sp 0x0000004c38bfe1e0 [Optimized] _ExpressionTransformer@226095904.visitConditionalExpression+0xb6
+             pc 0x000001bf793be8ff fp 0x0000004c38bfe4b8 sp 0x0000004c38bfe4a0 [Optimized] _AwaitTransformer@226095904.visitIfStatement+0x8f
+             pc 0x000001bf794748e3 fp 0x0000004c38bfe4c8 sp 0x0000004c38bfe4c8 [Optimized] IfStatement.accept+0x27
+             pc 0x000001bf7939ec96 fp 0x0000004c38bfe520 sp 0x0000004c38bfe4d8 [Optimized] _AwaitTransformer@226095904.visitBlock+0xe2
+             pc 0x000001bf79474677 fp 0x0000004c38bfe530 sp 0x0000004c38bfe530 [Optimized] Block.accept+0x27
+             pc 0x000001bf792b06ed fp 0x0000004c38bfe560 sp 0x0000004c38bfe540 [Optimized] Transformer.transform+0x85
+             pc 0x000001bf793b3b56 fp 0x0000004c38bfe5b0 sp 0x0000004c38bfe570 [Optimized] _AwaitTransformer@226095904.visitDelimited+0x7e
+             pc 0x000001bf793be8ff fp 0x0000004c38bfe5d8 sp 0x0000004c38bfe5c0 [Optimized] _AwaitTransformer@226095904.visitIfStatement+0x8f
+             pc 0x000001bf794748e3 fp 0x0000004c38bfe5e8 sp 0x0000004c38bfe5e8 [Optimized] IfStatement.accept+0x27
+             pc 0x000001bf7939ec96 fp 0x0000004c38bfe640 sp 0x0000004c38bfe5f8 [Optimized] _AwaitTransformer@226095904.visitBlock+0xe2
+             pc 0x000001bf79474677 fp 0x0000004c38bfe650 sp 0x0000004c38bfe650 [Optimized] Block.accept+0x27
+             pc 0x000001bf792b06ed fp 0x0000004c38bfe680 sp 0x0000004c38bfe660 [Optimized] Transformer.transform+0x85
+             pc 0x000001bf793b3b56 fp 0x0000004c38bfe6d0 sp 0x0000004c38bfe690 [Optimized] _AwaitTransformer@226095904.visitDelimited+0x7e
+             pc 0x000001bf793be8ff fp 0x0000004c38bfe6f8 sp 0x0000004c38bfe6e0 [Optimized] _AwaitTransformer@226095904.visitIfStatement+0x8f
+             pc 0x000001bf794748e3 fp 0x0000004c38bfe708 sp 0x0000004c38bfe708 [Optimized] IfStatement.accept+0x27
+             pc 0x000001bf7939ec96 fp 0x0000004c38bfe760 sp 0x0000004c38bfe718 [Optimized] _AwaitTransformer@226095904.visitBlock+0xe2
+             pc 0x000001bf79474677 fp 0x0000004c38bfe770 sp 0x0000004c38bfe770 [Optimized] Block.accept+0x27
+             pc 0x000001bf792b06ed fp 0x0000004c38bfe7a0 sp 0x0000004c38bfe780 [Optimized] Transformer.transform+0x85
+             pc 0x000001bf793b3b56 fp 0x0000004c38bfe7f0 sp 0x0000004c38bfe7b0 [Optimized] _AwaitTransformer@226095904.visitDelimited+0x7e
+             pc 0x000001bf793b8774 fp 0x0000004c38bfe838 sp 0x0000004c38bfe800 [Optimized] _AwaitTransformer@226095904.visitWhileStatement+0x2c
+             pc 0x000001bf794747cb fp 0x0000004c38bfe848 sp 0x0000004c38bfe848 [Optimized] WhileStatement.accept+0x27
+             pc 0x000001bf7939ec96 fp 0x0000004c38bfe8a0 sp 0x0000004c38bfe858 [Optimized] _AwaitTransformer@226095904.visitBlock+0xe2
+             pc 0x000001bf79474677 fp 0x0000004c38bfe8b0 sp 0x0000004c38bfe8b0 [Optimized] Block.accept+0x27
+             pc 0x000001bf792b06ed fp 0x0000004c38bfe8e0 sp 0x0000004c38bfe8c0 [Optimized] Transformer.transform+0x85
+             pc 0x000001bf7941d9e3 fp 0x0000004c38bfe930 sp 0x0000004c38bfe8f0 [Optimized] _AwaitTransformer@226095904.visitFunctionNode+0x9b
+             pc 0x000001bf79473dbf fp 0x0000004c38bfe940 sp 0x0000004c38bfe940 [Optimized] FunctionNode.accept+0x27
+             pc 0x000001bf792b06ed fp 0x0000004c38bfe970 sp 0x0000004c38bfe950 [Optimized] Transformer.transform+0x85
+             pc 0x000001bf79463b2c fp 0x0000004c38bfe9b0 sp 0x0000004c38bfe980 [Optimized] Procedure.transformChildren+0x74
+             pc 0x000001bf79491c80 fp 0x0000004c38bfe9d8 sp 0x0000004c38bfe9c0 [Optimized] _AwaitTransformer@226095904.visitProcedure+0x50
+             pc 0x000001bf79472d8f fp 0x0000004c38bfe9e8 sp 0x0000004c38bfe9e8 [Optimized] Procedure.accept+0x27
+             pc 0x000001bf7943c8c8 fp 0x0000004c38bfea30 sp 0x0000004c38bfe9f8 [Optimized] Transformer.transformList+0xf4
+             pc 0x000001bf79463327 fp 0x0000004c38bfea70 sp 0x0000004c38bfea40 [Optimized] Class.transformChildren+0x19b
+             pc 0x000001bf79519c94 fp 0x0000004c38bfea88 sp 0x0000004c38bfea80 [Optimized] Transformer.defaultTreeNode+0x30
+             pc 0x000001bf7971762f fp 0x0000004c38bfea98 sp 0x0000004c38bfea98 [Optimized] TreeVisitorDefault.defaultExpression+0x1f
+             pc 0x000001bf79472c3f fp 0x0000004c38bfeaa8 sp 0x0000004c38bfeaa8 [Optimized] Class.accept+0x27
+             pc 0x000001bf7943c8c8 fp 0x0000004c38bfeaf0 sp 0x0000004c38bfeab8 [Optimized] Transformer.transformList+0xf4
+             pc 0x000001bf794637bc fp 0x0000004c38bfeb30 sp 0x0000004c38bfeb00 [Optimized] Library.transformChildren+0x10c
+             pc 0x000001bf7959053a fp 0x0000004c38bfeb78 sp 0x0000004c38bfeb40 [Optimized] transformLibraries+0xda
+             pc 0x000001bf79590414 fp 0x0000004c38bfec10 sp 0x0000004c38bfeb88 [Optimized] WasmTarget.performModularTransformationsOnLibraries+0x4a4
+             pc 0x000001bf798073cd fp 0x0000004c38bfec98 sp 0x0000004c38bfec20 [Optimized] KernelTarget.runBuildTransformations+0x2fd
+             pc 0x000001bf79806e57 fp 0x0000004c38bfecd8 sp 0x0000004c38bfeca8 [Optimized] KernelTarget.buildComponent.<anonymous closure>+0x1eb
+             pc 0x000001bf7971e5a8 fp 0x0000004c38bfed08 sp 0x0000004c38bfece8 [Optimized] _SuspendState@5048458._createAsyncStarCallback@5048458.<anonymous closure>+0x48
+             pc 0x000001bf78e8054c fp 0x0000004c38bfed88 sp 0x0000004c38bfed18 [Optimized] _rootRunUnary@5048458+0x6c
+             pc 0x000001bf78e8064d fp 0x0000004c38bfedc8 sp 0x0000004c38bfed98 [Optimized] _rootRunUnary@5048458+0x91
+             pc 0x000001bf7971f6ea fp 0x0000004c38bfee28 sp 0x0000004c38bfedd8 [Optimized] _SuspendState@5048458._awaitCompletedFuture@5048458.run+0x176
+             pc 0x000001bf78e81132 fp 0x0000004c38bfeea0 sp 0x0000004c38bfee38 [Optimized] _rootRun@5048458+0x86
+             pc 0x000001bf78e811f8 fp 0x0000004c38bfeed8 sp 0x0000004c38bfeeb0 [Optimized] _rootRun@5048458+0x88
+             pc 0x000001bf7957d699 fp 0x0000004c38bfef20 sp 0x0000004c38bfeee8 [Optimized] _CustomZone@5048458.run+0xb9
+             pc 0x000001bf79600229 fp 0x0000004c38bfef48 sp 0x0000004c38bfef30 [Optimized] _CustomZone@5048458.bindCallback.<anonymous closure>+0x3d
+             pc 0x000001bf78e7cbf4 fp 0x0000004c38bfef68 sp 0x0000004c38bfef58 [Optimized] _microtaskLoop@5048458+0xd4
+             pc 0x000001bf78e7ca69 fp 0x0000004c38bfefb8 sp 0x0000004c38bfef78 [Optimized] _startMicrotaskLoop@5048458+0x29
+             pc 0x000001bf78e7ca2f fp 0x0000004c38bfefc8 sp 0x0000004c38bfefc8 [Optimized] _startMicrotaskLoop@5048458+0x13
+             pc 0x000001bf78e79336 fp 0x0000004c38bfefe0 sp 0x0000004c38bfefd8 [Optimized] _runPendingImmediateCallback@1026248+0x4a
+             pc 0x000001bf78e792d5 fp 0x0000004c38bff008 sp 0x0000004c38bfeff0 [Optimized] _RawReceivePort@1026248._handleMessage@1026248+0xcd
+             pc 0x000001bf78e6c6cb fp 0x0000004c38bff130 sp 0x0000004c38bff018 [Stub] Entry frame
+[   +1 ms] Unexpected wasm dry run failure (-1073740791):
+[        ] 
+           ===== CRASH =====
+           ExceptionCode=-1073741819, ExceptionFlags=0, ExceptionAddress=000001BF792DA3DE
+           version=3.12.2 (stable) (Tue Jun 9 01:11:39 2026 -0700) on "windows_x64"
+           pid=18996, thread=22804, isolate_group=main(000001BF7A073FE0), isolate=main(000001BF76BAED70)
+           os=windows, arch=x64, comp=no, sim=no
+           isolate_instructions=1bf78e6ec00, vm_instructions=1bf78e68000
+           fp=4c38bfe490, sp=4c38bfe1e0, pc=1bf792da3de
+             pc 0x000001bf792da3de fp 0x0000004c38bfe490 Unknown symbol
+             pc 0x000001bf793be8ff fp 0x0000004c38bfe4b8 Unknown symbol
+             pc 0x000001bf794748e3 fp 0x0000004c38bfe4c8 Unknown symbol
+             pc 0x000001bf7939ec96 fp 0x0000004c38bfe520 Unknown symbol
+             pc 0x000001bf79474677 fp 0x0000004c38bfe530 Unknown symbol
+             pc 0x000001bf792b06ed fp 0x0000004c38bfe560 Unknown symbol
+             pc 0x000001bf793b3b56 fp 0x0000004c38bfe5b0 Unknown symbol
+             pc 0x000001bf793be8ff fp 0x0000004c38bfe5d8 Unknown symbol
+             pc 0x000001bf794748e3 fp 0x0000004c38bfe5e8 Unknown symbol
+             pc 0x000001bf7939ec96 fp 0x0000004c38bfe640 Unknown symbol
+             pc 0x000001bf79474677 fp 0x0000004c38bfe650 Unknown symbol
+             pc 0x000001bf792b06ed fp 0x0000004c38bfe680 Unknown symbol
+             pc 0x000001bf793b3b56 fp 0x0000004c38bfe6d0 Unknown symbol
+             pc 0x000001bf793be8ff fp 0x0000004c38bfe6f8 Unknown symbol
+             pc 0x000001bf794748e3 fp 0x0000004c38bfe708 Unknown symbol
+             pc 0x000001bf7939ec96 fp 0x0000004c38bfe760 Unknown symbol
+             pc 0x000001bf79474677 fp 0x0000004c38bfe770 Unknown symbol
+             pc 0x000001bf792b06ed fp 0x0000004c38bfe7a0 Unknown symbol
+             pc 0x000001bf793b3b56 fp 0x0000004c38bfe7f0 Unknown symbol
+             pc 0x000001bf793b8774 fp 0x0000004c38bfe838 Unknown symbol
+             pc 0x000001bf794747cb fp 0x0000004c38bfe848 Unknown symbol
+             pc 0x000001bf7939ec96 fp 0x0000004c38bfe8a0 Unknown symbol
+             pc 0x000001bf79474677 fp 0x0000004c38bfe8b0 Unknown symbol
+             pc 0x000001bf792b06ed fp 0x0000004c38bfe8e0 Unknown symbol
+             pc 0x000001bf7941d9e3 fp 0x0000004c38bfe930 Unknown symbol
+             pc 0x000001bf79473dbf fp 0x0000004c38bfe940 Unknown symbol
+             pc 0x000001bf792b06ed fp 0x0000004c38bfe970 Unknown symbol
+             pc 0x000001bf79463b2c fp 0x0000004c38bfe9b0 Unknown symbol
+             pc 0x000001bf79491c80 fp 0x0000004c38bfe9d8 Unknown symbol
+             pc 0x000001bf79472d8f fp 0x0000004c38bfe9e8 Unknown symbol
+             pc 0x000001bf7943c8c8 fp 0x0000004c38bfea30 Unknown symbol
+             pc 0x000001bf79463327 fp 0x0000004c38bfea70 Unknown symbol
+             pc 0x000001bf79519c94 fp 0x0000004c38bfea88 Unknown symbol
+             pc 0x000001bf7971762f fp 0x0000004c38bfea98 Unknown symbol
+             pc 0x000001bf79472c3f fp 0x0000004c38bfeaa8 Unknown symbol
+             pc 0x000001bf7943c8c8 fp 0x0000004c38bfeaf0 Unknown symbol
+             pc 0x000001bf794637bc fp 0x0000004c38bfeb30 Unknown symbol
+             pc 0x000001bf7959053a fp 0x0000004c38bfeb78 Unknown symbol
+             pc 0x000001bf79590414 fp 0x0000004c38bfec10 Unknown symbol
+             pc 0x000001bf798073cd fp 0x0000004c38bfec98 Unknown symbol
+             pc 0x000001bf79806e57 fp 0x0000004c38bfecd8 Unknown symbol
+             pc 0x000001bf7971e5a8 fp 0x0000004c38bfed08 Unknown symbol
+             pc 0x000001bf78e8054c fp 0x0000004c38bfed88 Unknown symbol
+             pc 0x000001bf78e8064d fp 0x0000004c38bfedc8 Unknown symbol
+             pc 0x000001bf7971f6ea fp 0x0000004c38bfee28 Unknown symbol
+             pc 0x000001bf78e81132 fp 0x0000004c38bfeea0 Unknown symbol
+             pc 0x000001bf78e811f8 fp 0x0000004c38bfeed8 Unknown symbol
+             pc 0x000001bf7957d699 fp 0x0000004c38bfef20 Unknown symbol
+             pc 0x000001bf79600229 fp 0x0000004c38bfef48 Unknown symbol
+             pc 0x000001bf78e7cbf4 fp 0x0000004c38bfef68 Unknown symbol
+             pc 0x000001bf78e7ca69 fp 0x0000004c38bfefb8 Unknown symbol
+             pc 0x000001bf78e7ca2f fp 0x0000004c38bfefc8 Unknown symbol
+             pc 0x000001bf78e79336 fp 0x0000004c38bfefe0 Unknown symbol
+             pc 0x000001bf78e792d5 fp 0x0000004c38bff008 Unknown symbol
+             pc 0x000001bf78e6c6cb fp 0x0000004c38bff130 Unknown symbol
+           -- End of DumpStackTrace
+             pc 0x000001bf792da3de fp 0x0000004c38bfe490 sp 0x0000004c38bfe1e0 [Optimized] _ExpressionTransformer@226095904.visitConditionalExpression+0xb6
+             pc 0x000001bf793be8ff fp 0x0000004c38bfe4b8 sp 0x0000004c38bfe4a0 [Optimized] _AwaitTransformer@226095904.visitIfStatement+0x8f
+             pc 0x000001bf794748e3 fp 0x0000004c38bfe4c8 sp 0x0000004c38bfe4c8 [Optimized] IfStatement.accept+0x27
+             pc 0x000001bf7939ec96 fp 0x0000004c38bfe520 sp 0x0000004c38bfe4d8 [Optimized] _AwaitTransformer@226095904.visitBlock+0xe2
+             pc 0x000001bf79474677 fp 0x0000004c38bfe530 sp 0x0000004c38bfe530 [Optimized] Block.accept+0x27
+             pc 0x000001bf792b06ed fp 0x0000004c38bfe560 sp 0x0000004c38bfe540 [Optimized] Transformer.transform+0x85
+             pc 0x000001bf793b3b56 fp 0x0000004c38bfe5b0 sp 0x0000004c38bfe570 [Optimized] _AwaitTransformer@226095904.visitDelimited+0x7e
+             pc 0x000001bf793be8ff fp 0x0000004c38bfe5d8 sp 0x0000004c38bfe5c0 [Optimized] _AwaitTransformer@226095904.visitIfStatement+0x8f
+             pc 0x000001bf794748e3 fp 0x0000004c38bfe5e8 sp 0x0000004c38bfe5e8 [Optimized] IfStatement.accept+0x27
+             pc 0x000001bf7939ec96 fp 0x0000004c38bfe640 sp 0x0000004c38bfe5f8 [Optimized] _AwaitTransformer@226095904.visitBlock+0xe2
+             pc 0x000001bf79474677 fp 0x0000004c38bfe650 sp 0x0000004c38bfe650 [Optimized] Block.accept+0x27
+             pc 0x000001bf792b06ed fp 0x0000004c38bfe680 sp 0x0000004c38bfe660 [Optimized] Transformer.transform+0x85
+             pc 0x000001bf793b3b56 fp 0x0000004c38bfe6d0 sp 0x0000004c38bfe690 [Optimized] _AwaitTransformer@226095904.visitDelimited+0x7e
+             pc 0x000001bf793be8ff fp 0x0000004c38bfe6f8 sp 0x0000004c38bfe6e0 [Optimized] _AwaitTransformer@226095904.visitIfStatement+0x8f
+             pc 0x000001bf794748e3 fp 0x0000004c38bfe708 sp 0x0000004c38bfe708 [Optimized] IfStatement.accept+0x27
+             pc 0x000001bf7939ec96 fp 0x0000004c38bfe760 sp 0x0000004c38bfe718 [Optimized] _AwaitTransformer@226095904.visitBlock+0xe2
+             pc 0x000001bf79474677 fp 0x0000004c38bfe770 sp 0x0000004c38bfe770 [Optimized] Block.accept+0x27
+             pc 0x000001bf792b06ed fp 0x0000004c38bfe7a0 sp 0x0000004c38bfe780 [Optimized] Transformer.transform+0x85
+             pc 0x000001bf793b3b56 fp 0x0000004c38bfe7f0 sp 0x0000004c38bfe7b0 [Optimized] _AwaitTransformer@226095904.visitDelimited+0x7e
+             pc 0x000001bf793b8774 fp 0x0000004c38bfe838 sp 0x0000004c38bfe800 [Optimized] _AwaitTransformer@226095904.visitWhileStatement+0x2c
+             pc 0x000001bf794747cb fp 0x0000004c38bfe848 sp 0x0000004c38bfe848 [Optimized] WhileStatement.accept+0x27
+             pc 0x000001bf7939ec96 fp 0x0000004c38bfe8a0 sp 0x0000004c38bfe858 [Optimized] _AwaitTransformer@226095904.visitBlock+0xe2
+             pc 0x000001bf79474677 fp 0x0000004c38bfe8b0 sp 0x0000004c38bfe8b0 [Optimized] Block.accept+0x27
+             pc 0x000001bf792b06ed fp 0x0000004c38bfe8e0 sp 0x0000004c38bfe8c0 [Optimized] Transformer.transform+0x85
+             pc 0x000001bf7941d9e3 fp 0x0000004c38bfe930 sp 0x0000004c38bfe8f0 [Optimized] _AwaitTransformer@226095904.visitFunctionNode+0x9b
+             pc 0x000001bf79473dbf fp 0x0000004c38bfe940 sp 0x0000004c38bfe940 [Optimized] FunctionNode.accept+0x27
+             pc 0x000001bf792b06ed fp 0x0000004c38bfe970 sp 0x0000004c38bfe950 [Optimized] Transformer.transform+0x85
+             pc 0x000001bf79463b2c fp 0x0000004c38bfe9b0 sp 0x0000004c38bfe980 [Optimized] Procedure.transformChildren+0x74
+             pc 0x000001bf79491c80 fp 0x0000004c38bfe9d8 sp 0x0000004c38bfe9c0 [Optimized] _AwaitTransformer@226095904.visitProcedure+0x50
+             pc 0x000001bf79472d8f fp 0x0000004c38bfe9e8 sp 0x0000004c38bfe9e8 [Optimized] Procedure.accept+0x27
+             pc 0x000001bf7943c8c8 fp 0x0000004c38bfea30 sp 0x0000004c38bfe9f8 [Optimized] Transformer.transformList+0xf4
+             pc 0x000001bf79463327 fp 0x0000004c38bfea70 sp 0x0000004c38bfea40 [Optimized] Class.transformChildren+0x19b
+             pc 0x000001bf79519c94 fp 0x0000004c38bfea88 sp 0x0000004c38bfea80 [Optimized] Transformer.defaultTreeNode+0x30
+             pc 0x000001bf7971762f fp 0x0000004c38bfea98 sp 0x0000004c38bfea98 [Optimized] TreeVisitorDefault.defaultExpression+0x1f
+             pc 0x000001bf79472c3f fp 0x0000004c38bfeaa8 sp 0x0000004c38bfeaa8 [Optimized] Class.accept+0x27
+             pc 0x000001bf7943c8c8 fp 0x0000004c38bfeaf0 sp 0x0000004c38bfeab8 [Optimized] Transformer.transformList+0xf4
+             pc 0x000001bf794637bc fp 0x0000004c38bfeb30 sp 0x0000004c38bfeb00 [Optimized] Library.transformChildren+0x10c
+             pc 0x000001bf7959053a fp 0x0000004c38bfeb78 sp 0x0000004c38bfeb40 [Optimized] transformLibraries+0xda
+             pc 0x000001bf79590414 fp 0x0000004c38bfec10 sp 0x0000004c38bfeb88 [Optimized] WasmTarget.performModularTransformationsOnLibraries+0x4a4
+             pc 0x000001bf798073cd fp 0x0000004c38bfec98 sp 0x0000004c38bfec20 [Optimized] KernelTarget.runBuildTransformations+0x2fd
+             pc 0x000001bf79806e57 fp 0x0000004c38bfecd8 sp 0x0000004c38bfeca8 [Optimized] KernelTarget.buildComponent.<anonymous closure>+0x1eb
+             pc 0x000001bf7971e5a8 fp 0x0000004c38bfed08 sp 0x0000004c38bfece8 [Optimized] _SuspendState@5048458._createAsyncStarCallback@5048458.<anonymous closure>+0x48
+             pc 0x000001bf78e8054c fp 0x0000004c38bfed88 sp 0x0000004c38bfed18 [Optimized] _rootRunUnary@5048458+0x6c
+             pc 0x000001bf78e8064d fp 0x0000004c38bfedc8 sp 0x0000004c38bfed98 [Optimized] _rootRunUnary@5048458+0x91
+             pc 0x000001bf7971f6ea fp 0x0000004c38bfee28 sp 0x0000004c38bfedd8 [Optimized] _SuspendState@5048458._awaitCompletedFuture@5048458.run+0x176
+             pc 0x000001bf78e81132 fp 0x0000004c38bfeea0 sp 0x0000004c38bfee38 [Optimized] _rootRun@5048458+0x86
+             pc 0x000001bf78e811f8 fp 0x0000004c38bfeed8 sp 0x0000004c38bfeeb0 [Optimized] _rootRun@5048458+0x88
+             pc 0x000001bf7957d699 fp 0x0000004c38bfef20 sp 0x0000004c38bfeee8 [Optimized] _CustomZone@5048458.run+0xb9
+             pc 0x000001bf79600229 fp 0x0000004c38bfef48 sp 0x0000004c38bfef30 [Optimized] _CustomZone@5048458.bindCallback.<anonymous closure>+0x3d
+             pc 0x000001bf78e7cbf4 fp 0x0000004c38bfef68 sp 0x0000004c38bfef58 [Optimized] _microtaskLoop@5048458+0xd4
+             pc 0x000001bf78e7ca69 fp 0x0000004c38bfefb8 sp 0x0000004c38bfef78 [Optimized] _startMicrotaskLoop@5048458+0x29
+             pc 0x000001bf78e7ca2f fp 0x0000004c38bfefc8 sp 0x0000004c38bfefc8 [Optimized] _startMicrotaskLoop@5048458+0x13
+             pc 0x000001bf78e79336 fp 0x0000004c38bfefe0 sp 0x0000004c38bfefd8 [Optimized] _runPendingImmediateCallback@1026248+0x4a
+             pc 0x000001bf78e792d5 fp 0x0000004c38bff008 sp 0x0000004c38bfeff0 [Optimized] _RawReceivePort@1026248._handleMessage@1026248+0xcd
+             pc 0x000001bf78e6c6cb fp 0x0000004c38bff130 sp 0x0000004c38bff018 [Stub] Entry frame
+
+[        ] Use --no-wasm-dry-run to disable these warnings.
+[        ] dart2wasm: Complete
+[  +24 ms] Skipping target: web_release_bundle
+[ +459 ms] web_service_worker: Starting due to {InvalidatedReasonKind.inputChanged: The following inputs have updated contents: C:\Users\bitta\Documents\Projects\bootrank\prueba_flutter\build\web\flutter_bootstrap.js}
+[   +2 ms] web_service_worker: Complete
+[   +1 ms] Persisting file store
+[   +3 ms] Done persisting file store
+[   +5 ms] Compiling lib\main.dart for the Web... (completed in 4.4s)
+[        ] √ Built build\web
+[        ] "flutter web" took 4,581ms.
+[   +2 ms] Running 1 shutdown hook
+[        ] Shutdown hooks complete
+[        ] exiting with code 0
